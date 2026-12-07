@@ -1,0 +1,41 @@
+{
+  "version": "1.1.0",
+  "saved_at": "2026-12-07T05:31:48",
+  "author": "student",
+  "model_type": "Pipeline",
+  "algorithm": "LogisticRegression",
+  "features": [
+    "latitude",
+    "longitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365",
+    "neighbourhood_group",
+    "neighbourhood",
+    "room_type"
+  ],
+  "n_features": 10,
+  "n_train": 36671,
+  "n_test": 12224,
+  "metrics": {
+    "train_accuracy": 0.8362466253988166,
+    "test_accuracy": 0.8359784031413613,
+    "test_auc_roc": 0.9063813191532785
+  },
+  "environment": {
+    "python_version": "3.11.13",
+    "sklearn_version": "1.9.1",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0"
+  },
+  "comment": "Экспериментальная версия с C=10.0",
+  "hyperparameters": {
+    "C": 10.0,
+    "penalty": "l2",
+    "max_iter": 2000,
+    "random_state": 42
+  }
+}

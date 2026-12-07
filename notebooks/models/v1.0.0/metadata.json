@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "saved_at": "2026-12-07T05:31:47",
+  "author": "student",
+  "model_type": "Pipeline",
+  "algorithm": "LogisticRegression",
+  "features": [
+    "latitude",
+    "longitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365",
+    "neighbourhood_group",
+    "neighbourhood",
+    "room_type"
+  ],
+  "numeric_features": [
+    "latitude",
+    "longitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "categorical_features": [
+    "neighbourhood_group",
+    "neighbourhood",
+    "room_type"
+  ],
+  "target": "high_price",
+  "target_definition": "1 — цена выше медианной; 0 — цена не выше медианной",
+  "price_median": 106.0,
+  "hyperparameters": {
+    "C": 1.0,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "metrics": {
+    "train_accuracy": 0.8351831147228055,
+    "test_accuracy": 0.836878272251309,
+    "test_precision": 0.8263492063492064,
+    "test_recall": 0.8526039960694399,
+    "test_f1": 0.8392713203288731,
+    "test_roc_auc": 0.9070072609570465,
+    "test_pr_auc": 0.9038356718578541,
+    "test_log_loss": 0.38700739620003155,
+    "test_brier_score": 0.11913041699088926
+  },
+  "data_info": {
+    "n_total": 48895,
+    "n_train": 36671,
+    "n_test": 12224,
+    "n_features": 10,
+    "class_distribution_train": {
+      "class_0": 18354,
+      "class_1": 18317
+    },
+    "class_distribution_test": {
+      "class_0": 6118,
+      "class_1": 6106
+    }
+  },
+  "environment": {
+    "python_version": "3.11.13",
+    "sklearn_version": "1.9.1",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0"
+  },
+  "comment": "Бинарная классификация объявлений Airbnb по медианной цене."
+}
